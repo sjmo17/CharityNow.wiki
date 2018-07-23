@@ -11,23 +11,19 @@ A user opens the app and is greeted with a map of their current location. They c
 ​
 # Technical
 ## Models
-[What data are we dealing with? What classes will we create for that data?]
 Pins/Search Locations Model
 ​
 ## Views
-[What custom views do we need to create? Include pictures of your prototypes/sketches!]
 Main Map View
 Search Popup View
 Location/Pin Information View
 ​
 ## Controllers
-[What controllers will we need? What will they do?]
 Main Map Controller - shows map view to user, shows visible pins on locations, preview information on pins
 Search Controller - holds information from filters & search
 Information Controller - displays information about location/charity
 ​
 ## Other
-[Any other frameworks / things we will need? Helpers? Services?]
 Model Service that creates models based on search results gotten from API
 ​
 # Weekly Milestone
