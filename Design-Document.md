@@ -42,3 +42,4 @@ A user opens the app and is greeted with a map of their current location. They c
 * Bookmarked groups for news feed
 * Bookmarked groups appear on map originally(different color pins)
 * Environment Statistics
+* Reset search to bookmarked locations
