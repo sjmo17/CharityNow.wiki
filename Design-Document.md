@@ -1,4 +1,4 @@
-# My App Name
+# CharityNow
 An app for users to search for local charities to donate to.
 ​
 ## Audience
