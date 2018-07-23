@@ -24,21 +24,21 @@ A user opens the app and is greeted with a map of their current location. They c
 ​
 # Weekly Milestone
 ## Week 4 - Usable Build
-Paper prototype
-Planning UI and Framework
-Main Views and Flow
+* Paper prototype
+* Planning UI and Framework
+* Main Views and Flow
 ​
 ## Week 5 - Finish Features
-Search function
-Organizations based on locations
-Search filters
-Organization Information when clicking for more information
-Pins on map around user location
-Basic information displayed on pin when clicked
+* Search function
+* Organizations based on locations
+* Search filters
+* Organization Information when clicking for more information
+* Pins on map around user location
+* Basic information displayed on pin when clicked
 
 ## Week 6 - Polish
-Color, better interface, aesthetic, app icon
-News feed
-Bookmarked groups for news feed
-Bookmarked groups appear on map originally(different color pins)
-Environment Statistics
+* Color, better interface, aesthetic, app icon
+* News feed
+* Bookmarked groups for news feed
+* Bookmarked groups appear on map originally(different color pins)
+* Environment Statistics
